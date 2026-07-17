@@ -1,6 +1,6 @@
 #!/bin/bash
 
-pytest /tests/test_outputs.py -rA
+pytest /tests/test_outputs.py -rA --ctrf /logs/verifier/ctrf.json
 
 if [ $? -eq 0 ]; then
     echo 1 > /logs/verifier/reward.txt

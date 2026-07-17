@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__24f131caadc5e88941b0db7cf2062dff: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__nkk66bd__env --project-directory /Users/aniketsujay/Dev/handshake-ai/log-report/environment -f /private/var/folders/sw/76t8cc415tj9lntxpd81n2lc0000gn/T/tmpmv3kdf6t/log-report__nkk66bD__env-docker-compose-resources.json -f /Users/aniketsujay/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/sw/76t8cc415tj9lntxpd81n2lc0000gn/T/tmpdayqq7_9/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-17__17-32-36/log-report__nkk66bD/artifacts/app/report.json. Return code: 1. Stdout:  log-report__nkk66bd__env-main-1 copy log-report__nkk66bd__env-main-1:/app/report.json to jobs/2026-07-17__17-32-36/log-report__nkk66bD/artifacts/app/report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container dcabf5c194b53a96a560fd775d76f63157dc5b92bec79abae69a5090e29302b5
+. Stderr: None. 

@@ -1,0 +1,77 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 6,
+            "passed": 5,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784289846.8186994,
+            "stop": 1784289846.845915
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0006883330024720635,
+                "start": 1784289846.8342946,
+                "stop": 1784289846.8352692,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_nonempty",
+                "status": "passed",
+                "duration": 0.0005106659991724882,
+                "start": 1784289846.8354213,
+                "stop": 1784289846.836101,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_has_expected_keys",
+                "status": "passed",
+                "duration": 0.0006092489966249559,
+                "start": 1784289846.8362253,
+                "stop": 1784289846.8370078,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "passed",
+                "duration": 0.0005024589991080575,
+                "start": 1784289846.8371892,
+                "stop": 1784289846.8378477,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0006662909981969278,
+                "start": 1784289846.837979,
+                "stop": 1784289846.8449388,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_unique_ips():\n        report = load_report()\n>       assert report[\"unique_ips\"] == 4\nE       assert 3 == 4\n\n/tests/test_outputs.py:38: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00047841699779382907,
+                "start": 1784289846.8450632,
+                "stop": 1784289846.8456962,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
